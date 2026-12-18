@@ -2280,7 +2280,7 @@ html {
   content: "";
   position: absolute;
   inset: 0;                         /* stretch to cover the whole photo */
-  background: rgba(0, 0, 0, 0.35);  /* colour + opacity of the overlay */
+  background: rgba(0, 0, 0, 0.406);  /* colour + opacity of the overlay */
 }
 
 .banner {
@@ -2295,7 +2295,7 @@ html {
     155deg,
     rgba(0, 0, 0, 0.952) 5%,
     /* rgba(191, 198, 198, 0.395) 15%, */ rgba(0, 0, 0, 0.283) 40%,
-    rgba(71, 35, 13, 0.61) 62%,
+    rgba(71, 35, 13, 0.386) 62%,
     /* rgba(188, 193, 194, 0) 80%, */ rgb(0, 0, 0) 85%
       /* rgba(0, 41, 65, 0.648) 85% */
   );
