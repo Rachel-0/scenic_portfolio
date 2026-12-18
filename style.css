@@ -1,3 +1,7 @@
+:root {
+  --burntumber: #8A3324;
+}
+
 /* W3.CSS 4.15 December 2020 by Jan Egil and Borge Refsnes */
 html {
   box-sizing: border-box;
@@ -2254,10 +2258,10 @@ html {
 
 .parallax {
   /* The image used */
-  background-image: url("compressed_sceneic_portfolio/PXL_20250805_083319760.MP (1) (1).jpg");
+  background-image: url("images/Paintmix.MP.jpg");
 
   @media (max-width: 480px) {
-    background-image: url("compressed_sceneic_portfolio/PXL_20250805_083319760.MP (2).jpg");
+    background-image: url("images/Paintmix.MP.jpg");
   }
 
   /* Set a specific height */
@@ -2268,25 +2272,35 @@ html {
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+  position: relative; 
+}
+
+
+.parallax::before {
+  content: "";
+  position: absolute;
+  inset: 0;                         /* stretch to cover the whole photo */
+  background: rgba(0, 0, 0, 0.35);  /* colour + opacity of the overlay */
 }
 
 .banner {
+  width: 45vw;
   position: absolute;
-  top: 0;
-  right: 0; /* moves circle to the right side */
+  top: 2%;
+  right: 23%; /* moves circle to the right side */
   /* width: auto; /* set your circle size */
   /* height: auto; must match width */
   border-radius: 50%; /* makes the circle */
   background: linear-gradient(
     155deg,
-    rgba(255, 255, 255, 0.559) 5%,
-    /* rgba(191, 198, 198, 0.395) 15%, */ rgba(35, 206, 195, 0.397) 40%,
-    rgba(35, 206, 195, 0.463) 62%,
-    /* rgba(188, 193, 194, 0) 80%, */ rgba(9, 55, 52, 0.509) 85%
+    rgba(0, 0, 0, 0.952) 5%,
+    /* rgba(191, 198, 198, 0.395) 15%, */ rgba(0, 0, 0, 0.283) 40%,
+    rgba(71, 35, 13, 0.61) 62%,
+    /* rgba(188, 193, 194, 0) 80%, */ rgb(0, 0, 0) 85%
       /* rgba(0, 41, 65, 0.648) 85% */
   );
   z-index: 3;
-  margin-top: 5%;
+  margin-top: 0%;
   /* margin-left: 60%; */
   margin-left: 5%;
   margin-right: 5%;
@@ -2299,18 +2313,18 @@ html {
 
   text-align: center;
   padding: 20px;
-  color: rgb(0, 0, 0);
+  color: rgb(245, 236, 200);
 }
 
 .banner h1 {
-  font-size: 60px; /* adjust */
+  font-size: 65px; /* adjust */
   margin: 0;
 }
 
 .banner p {
   font-size: 50px; /* adjust */
   margin: 0;
-  color: rgb(255, 255, 255);
+  color: rgb(217, 214, 206);
 }
 
 @media (max-width: 768px) {

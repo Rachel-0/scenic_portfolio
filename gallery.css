@@ -1,4 +1,8 @@
 /* ===== Gallery controls (filters + view toggle) ===== */
+:root {
+  --burntumber: #8A3324;
+}
+
 .g-controls {
   display: flex;
   flex-wrap: wrap;
@@ -258,10 +262,11 @@
   gap: 6px;
   background: none;
   border: none;
+  /* border-block-end: solid; */
   cursor: pointer;
-  color: #fff;
+  color: var(--burntumber);
   font-family: "Montserrat", sans-serif;
-  font-size: 16px;
+  font-size: 25px;
   letter-spacing: 3px;
   text-transform: uppercase;
   text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
@@ -278,8 +283,8 @@
 .gallery-hint-arrow {
   width: 12px;
   height: 12px;
-  border-right: 2px solid #fff;
-  border-bottom: 2px solid #fff;
+  border-right: 2px solid var(--burntumber);
+  border-bottom: 2px solid var(--burntumber);
   transform: rotate(45deg);
   filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.6));
 }
