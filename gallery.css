@@ -1,0 +1,285 @@
+/* ===== Gallery controls (filters + view toggle) ===== */
+.g-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.g-filters,
+.g-views {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.g-filter,
+.g-view {
+  border: 1px solid rgba(9, 55, 52, 0.25);
+  background: #fff;
+  color: #093734;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.g-filter:hover,
+.g-view:hover {
+  border-color: rgb(35, 206, 195);
+}
+
+.g-filter.is-active,
+.g-view.is-active {
+  background: rgb(35, 206, 195);
+  border-color: rgb(35, 206, 195);
+  color: #fff;
+}
+
+/* ===== Gallery items (shared) ===== */
+.g-item {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  cursor: zoom-in;
+  background: #e9eeee;
+}
+
+.g-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 0; /* overrides the page-wide img margin-bottom:-7px */
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.g-item:hover img,
+.g-item:focus-visible img {
+  transform: scale(1.04);
+}
+
+.g-item:focus-visible {
+  outline: 3px solid rgb(35, 206, 195);
+  outline-offset: 2px;
+}
+
+.is-hidden {
+  display: none !important;
+}
+
+/* ===== View 1: Mosaic (like your original layout, but one list of images) ===== */
+.gallery[data-view="mosaic"] {
+  columns: 3 220px;
+  column-gap: 15px;
+}
+
+.gallery[data-view="mosaic"] .g-item {
+  break-inside: avoid;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+  .gallery[data-view="mosaic"] {
+    columns: 2;
+    column-gap: 10px;
+  }
+  .gallery[data-view="mosaic"] .g-item {
+    margin-bottom: 10px;
+  }
+}
+
+/* ===== View 2: Grid (uniform square thumbnails, good for many images) ===== */
+.gallery[data-view="grid"] {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 10px;
+}
+
+.gallery[data-view="grid"] .g-item img {
+  aspect-ratio: 1 / 1;
+  height: 100%;
+}
+
+@media (max-width: 600px) {
+  .gallery[data-view="grid"] {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+  .gallery[data-view="grid"] .g-item {
+    border-radius: 6px;
+  }
+}
+
+/* ===== Lightbox ===== */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 2000; /* above the "More" button and side panel */
+  background: rgba(8, 20, 19, 0.93);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  font-family: "Montserrat", sans-serif;
+}
+
+.lightbox[hidden] {
+  display: none;
+}
+
+.lightbox.is-open {
+  opacity: 1;
+}
+
+.lb-stage {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 60px 80px 12px;
+}
+
+.lb-img {
+  max-width: 100%;
+  max-height: calc(100vh - 150px);
+  border-radius: 6px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  transform: scale(0.94);
+  transition: transform 0.3s ease;
+  cursor: zoom-in;
+  user-select: none;
+}
+
+.lightbox.is-open .lb-img {
+  transform: scale(1);
+}
+
+.lightbox.is-open .lb-img.is-zoomed {
+  transform: scale(1.8);
+  cursor: zoom-out;
+}
+
+.lb-footer {
+  display: flex;
+  gap: 16px;
+  align-items: baseline;
+  color: rgb(224, 255, 252);
+  padding: 0 20px 20px;
+  text-align: center;
+}
+
+.lb-caption {
+  font-size: 15px;
+}
+
+.lb-count {
+  font-size: 13px;
+  opacity: 0.6;
+}
+
+.lb-btn {
+  position: absolute;
+  border: none;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  font-size: 26px;
+  line-height: 48px;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.lb-btn:hover,
+.lb-btn:focus-visible {
+  background: rgba(35, 206, 195, 0.8);
+  outline: none;
+}
+
+.lb-close {
+  top: 16px;
+  right: 16px;
+}
+
+.lb-prev {
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lb-next {
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+@media (max-width: 600px) {
+  .lb-stage {
+    padding: 64px 10px 10px;
+  }
+  .lb-prev,
+  .lb-next {
+    top: auto;
+    bottom: 14px;
+    transform: none;
+    width: 42px;
+    height: 42px;
+    line-height: 42px;
+  }
+  .lb-footer {
+    padding-bottom: 70px;
+    flex-direction: column;
+    gap: 4px;
+    align-items: center;
+  }
+}
+
+/* ===== "Gallery" scroll hint ===== */
+.gallery-hint {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%);
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+  opacity: 1;
+  transition: opacity 0.4s ease, visibility 0.4s;
+}
+
+.gallery-hint.is-gone {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.gallery-hint-arrow {
+  width: 12px;
+  height: 12px;
+  border-right: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  transform: rotate(45deg);
+  filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.6));
+}

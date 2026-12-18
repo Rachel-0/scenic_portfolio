@@ -5,6 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="gallery.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 <style>
@@ -87,179 +88,106 @@ body {
 </head>
 <body>
 
-
-<!-- Sidebar -->
-<!-- <nav class="w3-sidebar w3-black w3-animate-top w3-xxlarge" style="display:none;padding-top:150px" id="mySidebar">
-  <a href="javascript:void(0)" onclick="w3_close()" class="w3-button w3-black w3-xxlarge w3-padding w3-display-topright" style="padding:6px 24px">
-    <i class="fa fa-remove"></i>
-  </a>
-  <div class="w3-bar-block w3-center">
-    <a href="#" class="w3-bar-item w3-button w3-text-grey w3-hover-black">About</a>
-    <a href="#" class="w3-bar-item w3-button w3-text-grey w3-hover-black">My Work</a>
-     <a href="#" class="w3-bar-item w3-button w3-text-grey w3-hover-black"></a> -->
-    <!-- <a href="#" class="w3-bar-item w3-button w3-text-grey w3-hover-black">Contact</a>
-  </div>
-</nav> --> 
-
-<!-- !PAGE CONTENT! -->
-<!-- <div class="w3-content" style="max-width:100%"> -->
-
-<!-- <div class="parallax"></div>  -->
-
-
 <!-- Header -->
- 
-
 <header class="banner">
     <h1 class="texta"><b>Hi, I'm Rachel</b></h1>
     <p class="textb"><b>Scenic painter</b></p>
 </header>
-</div>
 
 <div class="parallax"></div>
 
 <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button>
 
-<style>
-/* Responsive swap: default (small screens) show 2-column, hide 3-column */
-.gallery-three { display: none; }
-.gallery-two  { display: block; }
+<!-- "Gallery" hint: disappears after a short scroll, click scrolls down a little -->
+<button type="button" class="gallery-hint" id="galleryHint" aria-label="Scroll down to the gallery">
+  <span>Gallery</span>
+  <span class="gallery-hint-arrow" aria-hidden="true"></span>
+</button>
 
-/* Large screens: show 3-column gallery, hide 2-column */
-@media (min-width: 900px) {
-  .gallery-three { display: block; }
-  .gallery-two  { display: none; }
-}
-</style>
+<!-- ===== Gallery ===== -->
+<section class="container" aria-label="Portfolio">
 
-<!-- Photo Grid (three-column for large screens) -->
-<div class="container gallery-three">
-    <div class="title">
-        <div class="photogallery" >
-            <div class="column">
-                <div class="photo"><img src="compressed_sceneic_portfolio/houses_finished2 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/gc_texture3 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/pink_paint.jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/GC_aerial.jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/roof1 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/paint1 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/red_pink (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/roof4 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/Rachel_tinypaint (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/greenhouse_texture2 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/grandcentral_nose (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/hydro9.jpg"></div>
-            </div>
-            <div class="column">   
-                <div class="photo"><img src="compressed_sceneic_portfolio/brush (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/snail_texture_hydro (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/green_house_texture (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/hydro1 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/gc_texture2 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/doggy_barbieprison (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/houses_finished1 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/concrete_texture (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/WhatsApp Image 2025-11-27 at 01.13.05 (7).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/rachel_roller.jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/paint2 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/gc_texture4 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/hydro4.jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/brushed_pink2 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/red_house_texture (1).jpg"></div>
-            </div>
-            <div class="column">    
-                <div class="photo"><img src="compressed_sceneic_portfolio/rachel_spray.jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/hydro2 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/pink_brushed_texture (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/planters1 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/grandcentral1 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/paint3 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/planters4 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/orange_house_texture (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/houses_finished3 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/blue_house_texture_shading (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/planters5 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/colour_match.jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/hydro_Rachel (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/blue_house_texture1 (1).jpg"></div>
-            </div>
-        </div>
+  <div class="g-controls">
+    <div class="g-filters" role="group" aria-label="Filter by project">
+      <button class="g-filter is-active" data-filter="all" aria-pressed="true">All</button>
+      <button class="g-filter" data-filter="grandcentral" aria-pressed="false">Grand Central</button>
+      <button class="g-filter" data-filter="hydro" aria-pressed="false">Hydro</button>
+      <button class="g-filter" data-filter="houses" aria-pressed="false">Houses</button>
+      <button class="g-filter" data-filter="planters" aria-pressed="false">Planters</button>
+      <button class="g-filter" data-filter="textures" aria-pressed="false">Textures</button>
+      <button class="g-filter" data-filter="process" aria-pressed="false">Process</button>
     </div>
-</div>
-
-<!-- Photo Grid (two-column for small screens) -->
-<div class="container gallery-two">
-    <div class="title">
-        <div class="photogallery" >
-            <div class="column">
-                <div class="photo"><img src="compressed_sceneic_portfolio/houses_finished2 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/gc_texture3 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/pink_paint.jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/GC_aerial.jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/roof1 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/paint1 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/snail_texture_hydro (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/roof4 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/Rachel_tinypaint (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/greenhouse_texture2 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/grandcentral_nose (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/hydro9.jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/brush (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/red_pink (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/green_house_texture (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/hydro1 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/gc_texture2 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/doggy_barbieprison (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/houses_finished1 (1).jpg"></div>
-                
-            </div>
-            <div class="column"> 
-                <div class="photo"><img src="compressed_sceneic_portfolio/WhatsApp Image 2025-11-27 at 01.13.05 (7).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/concrete_texture (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/rachel_roller.jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/paint2 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/gc_texture4 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/hydro4.jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/brushed_pink2 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/red_house_texture (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/rachel_spray.jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/hydro2 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/pink_brushed_texture (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/planters1 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/grandcentral1 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/paint3 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/planters4 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/orange_house_texture (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/houses_finished3 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/blue_house_texture_shading (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/planters5 (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/colour_match.jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/hydro_Rachel (1).jpg"></div>
-                <div class="photo"><img src="compressed_sceneic_portfolio/blue_house_texture1 (1).jpg"></div>
-            </div>
-        </div>
+    <div class="g-views" role="group" aria-label="Layout">
+      <button class="g-view is-active" data-view="mosaic" aria-pressed="true">Mosaic</button>
+      <button class="g-view" data-view="grid" aria-pressed="false">Grid</button>
     </div>
-</div>
-
-
-<!-- <div id="mySidepanel" class="sidenav">
-  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
-</div> -->
-
-<!-- <div id="mySidepanel" class="sidenav">
-  
-  
-  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
-  <a href="about.html" class="w3-bar-item w3-button w3-padding-large" >About</a>
-  <button class="dropdown-btn">Contact 
-    <i class="fa fa-caret-down"></i>
-  </button>
-  <div class="dropdown-container">
-    <p>rachel.cooper01@gmail.com</p>
-    <p>07946547482</p>
-    <p>Harringey, London</p>
   </div>
-</div> -->
+
+  <!--
+    To add a photo: copy one <figure> line, change the src, the alt text
+    (shown as the caption when enlarged) and the data-category
+    (must match one of the filter buttons above).
+    Optional: add data-full="path/to/bigger-version.jpg" on the <img>
+    to show a higher-resolution file in the enlarged view.
+  -->
+  <div id="gallery" class="gallery" data-view="mosaic">
+    <figure class="g-item" data-category="houses"><img src="compressed_sceneic_portfolio/houses_finished2 (1).jpg" alt="Finished house facades" loading="lazy"></figure>
+    <figure class="g-item" data-category="grandcentral"><img src="compressed_sceneic_portfolio/gc_texture3 (1).jpg" alt="Grand Central texture detail" loading="lazy"></figure>
+    <figure class="g-item" data-category="textures"><img src="compressed_sceneic_portfolio/pink_paint.jpg" alt="Pink paint finish" loading="lazy"></figure>
+    <figure class="g-item" data-category="grandcentral"><img src="compressed_sceneic_portfolio/GC_aerial.jpg" alt="Grand Central from above" loading="lazy"></figure>
+    <figure class="g-item" data-category="houses"><img src="compressed_sceneic_portfolio/roof1 (1).jpg" alt="Painted roof" loading="lazy"></figure>
+    <figure class="g-item" data-category="process"><img src="compressed_sceneic_portfolio/paint1 (1).jpg" alt="Paint in progress" loading="lazy"></figure>
+    <figure class="g-item" data-category="textures"><img src="compressed_sceneic_portfolio/red_pink (1).jpg" alt="Red and pink finish" loading="lazy"></figure>
+    <figure class="g-item" data-category="houses"><img src="compressed_sceneic_portfolio/roof4 (1).jpg" alt="Painted roof detail" loading="lazy"></figure>
+    <figure class="g-item" data-category="process"><img src="compressed_sceneic_portfolio/Rachel_tinypaint (1).jpg" alt="Rachel painting fine detail" loading="lazy"></figure>
+    <figure class="g-item" data-category="planters"><img src="compressed_sceneic_portfolio/greenhouse_texture2 (1).jpg" alt="Greenhouse texture" loading="lazy"></figure>
+    <figure class="g-item" data-category="grandcentral"><img src="compressed_sceneic_portfolio/grandcentral_nose (1).jpg" alt="Grand Central nose detail" loading="lazy"></figure>
+    <figure class="g-item" data-category="hydro"><img src="compressed_sceneic_portfolio/hydro9.jpg" alt="Hydro set" loading="lazy"></figure>
+    <figure class="g-item" data-category="process"><img src="compressed_sceneic_portfolio/brush (1).jpg" alt="Brushwork" loading="lazy"></figure>
+    <figure class="g-item" data-category="hydro"><img src="compressed_sceneic_portfolio/snail_texture_hydro (1).jpg" alt="Snail texture, Hydro" loading="lazy"></figure>
+    <figure class="g-item" data-category="houses"><img src="compressed_sceneic_portfolio/green_house_texture (1).jpg" alt="Green house texture" loading="lazy"></figure>
+    <figure class="g-item" data-category="hydro"><img src="compressed_sceneic_portfolio/hydro1 (1).jpg" alt="Hydro set" loading="lazy"></figure>
+    <figure class="g-item" data-category="grandcentral"><img src="compressed_sceneic_portfolio/gc_texture2 (1).jpg" alt="Grand Central texture detail" loading="lazy"></figure>
+    <figure class="g-item" data-category="process"><img src="compressed_sceneic_portfolio/doggy_barbieprison (1).jpg" alt="Barbie prison set" loading="lazy"></figure>
+    <figure class="g-item" data-category="houses"><img src="compressed_sceneic_portfolio/houses_finished1 (1).jpg" alt="Finished house facades" loading="lazy"></figure>
+    <figure class="g-item" data-category="textures"><img src="compressed_sceneic_portfolio/concrete_texture (1).jpg" alt="Faux concrete texture" loading="lazy"></figure>
+    <figure class="g-item" data-category="process"><img src="compressed_sceneic_portfolio/WhatsApp Image 2025-11-27 at 01.13.05 (7).jpg" alt="Work in progress" loading="lazy"></figure>
+    <figure class="g-item" data-category="process"><img src="compressed_sceneic_portfolio/rachel_roller.jpg" alt="Rachel rolling paint" loading="lazy"></figure>
+    <figure class="g-item" data-category="process"><img src="compressed_sceneic_portfolio/paint2 (1).jpg" alt="Paint in progress" loading="lazy"></figure>
+    <figure class="g-item" data-category="grandcentral"><img src="compressed_sceneic_portfolio/gc_texture4 (1).jpg" alt="Grand Central texture detail" loading="lazy"></figure>
+    <figure class="g-item" data-category="hydro"><img src="compressed_sceneic_portfolio/hydro4.jpg" alt="Hydro set" loading="lazy"></figure>
+    <figure class="g-item" data-category="textures"><img src="compressed_sceneic_portfolio/brushed_pink2 (1).jpg" alt="Brushed pink finish" loading="lazy"></figure>
+    <figure class="g-item" data-category="houses"><img src="compressed_sceneic_portfolio/red_house_texture (1).jpg" alt="Red house texture" loading="lazy"></figure>
+    <figure class="g-item" data-category="process"><img src="compressed_sceneic_portfolio/rachel_spray.jpg" alt="Rachel spraying paint" loading="lazy"></figure>
+    <figure class="g-item" data-category="hydro"><img src="compressed_sceneic_portfolio/hydro2 (1).jpg" alt="Hydro set" loading="lazy"></figure>
+    <figure class="g-item" data-category="textures"><img src="compressed_sceneic_portfolio/pink_brushed_texture (1).jpg" alt="Pink brushed texture" loading="lazy"></figure>
+    <figure class="g-item" data-category="planters"><img src="compressed_sceneic_portfolio/planters1 (1).jpg" alt="Painted planters" loading="lazy"></figure>
+    <figure class="g-item" data-category="grandcentral"><img src="compressed_sceneic_portfolio/grandcentral1 (1).jpg" alt="Grand Central" loading="lazy"></figure>
+    <figure class="g-item" data-category="process"><img src="compressed_sceneic_portfolio/paint3 (1).jpg" alt="Paint in progress" loading="lazy"></figure>
+    <figure class="g-item" data-category="planters"><img src="compressed_sceneic_portfolio/planters4 (1).jpg" alt="Painted planters" loading="lazy"></figure>
+    <figure class="g-item" data-category="houses"><img src="compressed_sceneic_portfolio/orange_house_texture (1).jpg" alt="Orange house texture" loading="lazy"></figure>
+    <figure class="g-item" data-category="houses"><img src="compressed_sceneic_portfolio/houses_finished3 (1).jpg" alt="Finished house facades" loading="lazy"></figure>
+    <figure class="g-item" data-category="houses"><img src="compressed_sceneic_portfolio/blue_house_texture_shading (1).jpg" alt="Blue house texture with shading" loading="lazy"></figure>
+    <figure class="g-item" data-category="planters"><img src="compressed_sceneic_portfolio/planters5 (1).jpg" alt="Painted planters" loading="lazy"></figure>
+    <figure class="g-item" data-category="textures"><img src="compressed_sceneic_portfolio/colour_match.jpg" alt="Colour matching samples" loading="lazy"></figure>
+    <figure class="g-item" data-category="hydro"><img src="compressed_sceneic_portfolio/hydro_Rachel (1).jpg" alt="Rachel on the Hydro set" loading="lazy"></figure>
+    <figure class="g-item" data-category="houses"><img src="compressed_sceneic_portfolio/blue_house_texture1 (1).jpg" alt="Blue house texture" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- ===== Lightbox (enlarged photo view) ===== -->
+<div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged photo">
+  <button class="lb-btn lb-close" aria-label="Close">&times;</button>
+  <button class="lb-btn lb-prev" aria-label="Previous photo">&#8249;</button>
+  <div class="lb-stage">
+    <img class="lb-img" alt="">
+  </div>
+  <div class="lb-footer">
+    <span class="lb-caption"></span>
+    <span class="lb-count"></span>
+  </div>
+  <button class="lb-btn lb-next" aria-label="Next photo">&#8250;</button>
+</div>
 
 <div id="mySidepanel" class="sidepanel">
   <a href="javascript:void(0)" class="closebtn" onclick="closeNav(); document.getElementById('openBtn').style.display='block';">×</a>
@@ -272,37 +200,12 @@ body {
 
 <button id="openBtn" class="openbtn" onclick="openNav(); this.style.display='none';">☰ More</button>
 
-<!-- End Page Content -->
-</div>
-
 <!-- Footer -->
 <footer class="w3-container w3-padding-64 w3-light-grey w3-center w3-opacity w3-xlarge" style="margin-top:128px"> 
-  <!-- <i class="fa fa-facebook-official w3-hover-opacity"></i>
-  <i class="fa fa-instagram w3-hover-opacity"></i>
-  <i class="fa fa-snapchat w3-hover-opacity"></i>
-  <i class="fa fa-pinterest-p w3-hover-opacity"></i>
-  <i class="fa fa-twitter w3-hover-opacity"></i>
-  <i class="fa fa-linkedin w3-hover-opacity"></i> -->
   <p class="w3-medium">Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank" class="w3-hover-text-green">w3.css</a></p>
 </footer>
 
-<script>
-/* Loop through all dropdown buttons to toggle between hiding and showing its dropdown content - This allows the user to have multiple dropdowns without any conflict */
-var dropdown = document.getElementsByClassName("dropdown-btn");
-var i;
-
-for (i = 0; i < dropdown.length; i++) {
-  dropdown[i].addEventListener("click", function() {
-    this.classList.toggle("active");
-    var dropdownContent = this.nextElementSibling;
-    if (dropdownContent.style.display === "block") {
-      dropdownContent.style.display = "none";
-    } else {
-      dropdownContent.style.display = "block";
-    }
-  });
-}
-</script>
+<script src="gallery.js"></script>
 
 <script>
 /* Prevent browser from restoring previous scroll on history navigation */
@@ -313,7 +216,7 @@ window.addEventListener('load', () => window.scrollTo(0, 0));
 window.addEventListener('beforeunload', () => window.scrollTo(0, 0));
 </script>
 
- <script>
+<script>
 // Get the button
 let mybutton = document.getElementById("myBtn");
 
@@ -328,35 +231,23 @@ function scrollFunction() {
   }
 }
 
+// "Gallery" hint: hide after a brief scroll, scroll down a little on click
+const galleryHint = document.getElementById("galleryHint");
+const HINT_HIDE_AFTER = 40; // pixels scrolled before the text disappears
+function updateHint() {
+  const y = window.scrollY || document.documentElement.scrollTop;
+  galleryHint.classList.toggle("is-gone", y > HINT_HIDE_AFTER);
+}
+window.addEventListener("scroll", updateHint, { passive: true });
+updateHint();
+galleryHint.addEventListener("click", function () {
+  window.scrollBy({ top: window.innerHeight * 0.6, behavior: "smooth" });
+});
+
 // When the user clicks on the button, scroll to the top of the document
 function topFunction() {
   document.body.scrollTop = 0;
   document.documentElement.scrollTop = 0;
-}
-</script>
-
-<script>
-
-
-
-// Toggle grid padding
-function myFunction() {
-  var x = document.getElementById("myGrid");
-  if (x.className === "w3-row") {
-    x.className = "w3-row-padding";
-  } else { 
-    x.className = x.className.replace("w3-row-padding", "w3-row");
-  }
-}
-
-// Open and close sidebar
-function w3_open() {
-  document.getElementById("mySidebar").style.width = "100%";
-  document.getElementById("mySidebar").style.display = "block";
-}
-
-function w3_close() {
-  document.getElementById("mySidebar").style.display = "none";
 }
 </script>
 
