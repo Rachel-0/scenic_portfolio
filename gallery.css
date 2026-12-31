@@ -253,7 +253,7 @@
 .gallery-hint {
   position: fixed;
   left: 50%;
-  bottom: 28px;
+  bottom: 70px;
   transform: translateX(-50%);
   z-index: 90;
   display: flex;
