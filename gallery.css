@@ -304,14 +304,14 @@
 
   /* ...and the circle banner */
   .banner {
-    width: 70vw;              /* 60% of the screen width; height follows */
+    width: 60vw;              /* 60% of the screen width; height follows */
     padding: 10px;
   }
   .banner h1 {
-    font-size: 26px;
+    font-size: 28px;
   }
   .banner p {
-    font-size: 22px;
+    font-size: 25px;
   }
 }
 
