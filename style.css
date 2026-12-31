@@ -2258,10 +2258,10 @@ html {
 
 .parallax {
   /* The image used */
-  background-image: url("images/PaintmixBackground.jpg");
+  background-image: url("images/PaintMixBackground.jpg");
 
   @media (max-width: 480px) {
-    background-image: url("images/PaintmixBackground.jpg");
+    background-image: url("images/PaintMixBackground.jpg");
   }
 
   /* Set a specific height */
