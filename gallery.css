@@ -294,7 +294,7 @@
 
   /* "Gallery" hint: sits a bit higher on phones */
   .gallery-hint {
-    bottom: 8%;               /* raise or lower to taste */
+    bottom: 30%;               /* raise or lower to taste */
   }
 
   /* Smaller header: the background photo area... */
@@ -304,7 +304,7 @@
 
   /* ...and the circle banner */
   .banner {
-    width: 60vw;              /* 60% of the screen width; height follows */
+    width: 70vw;              /* 60% of the screen width; height follows */
     padding: 10px;
   }
   .banner h1 {
