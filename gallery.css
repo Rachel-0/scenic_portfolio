@@ -327,8 +327,9 @@
 
   viewBtns.forEach(function (btn) {
     btn.addEventListener("click", function () { setView(btn.dataset.view); });
+  
+  setView(window.matchMedia("(max-width: 600px)").matches ? "grid" : "mosaic");
   });
 
-  // Default view: grid on phones, mosaic on larger screens
-  // (change 600 to match the breakpoint used in your CSS)
-  setView(window.matchMedia("(max-width: 600px)").matches ? "grid" : "mosaic");
+
+  
