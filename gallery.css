@@ -1,6 +1,6 @@
 /* ===== Gallery controls (filters + view toggle) ===== */
 :root {
-  --burntumber: #8A3324;
+  --burntumber: #8a3324;
 }
 
 .g-controls {
@@ -22,7 +22,7 @@
 
 .g-filter,
 .g-view {
-  border: 1px solid rgba(9, 55, 52, 0.25);
+  border: 1.5px solid rgba(9, 55, 52, 0.25);
   background: #fff;
   color: #093734;
   padding: 8px 16px;
@@ -34,7 +34,7 @@
 
 .g-filter:hover,
 .g-view:hover {
-  border-color: rgb(35, 206, 195);
+  border-color: rgb(151, 77, 54);
 }
 
 .g-filter.is-active,
@@ -264,7 +264,7 @@
   border: none;
   /* border-block-end: solid; */
   cursor: pointer;
-  color: var(--burntumber);
+  color: rgb(188, 94, 65);
   font-family: "Montserrat", sans-serif;
   font-size: 25px;
   letter-spacing: 3px;
