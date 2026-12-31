@@ -305,7 +305,7 @@
   /* ...and the circle banner */
   .banner {
     width: 60vw;              /* 60% of the screen width; height follows */
-    padding: 12px;
+    padding: 15px;
   }
   .banner h1 {
     font-size: 30px;
