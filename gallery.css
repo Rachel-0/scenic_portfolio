@@ -294,7 +294,7 @@
 
   /* "Gallery" hint: sits a bit higher on phones */
   .gallery-hint {
-    bottom: 30%;               /* raise or lower to taste */
+    bottom: 25%;               /* raise or lower to taste */
   }
 
   /* Smaller header: the background photo area... */
