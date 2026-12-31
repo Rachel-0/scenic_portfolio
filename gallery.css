@@ -314,3 +314,21 @@
     font-size: 22px;
   }
 }
+
+  /* ---- Mosaic / Grid toggle ---- */
+  function setView(view) {
+    viewBtns.forEach(function (b) {
+      const on = b.dataset.view === view;
+      b.classList.toggle("is-active", on);
+      b.setAttribute("aria-pressed", on);
+    });
+    gallery.dataset.view = view;
+  }
+
+  viewBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () { setView(btn.dataset.view); });
+  });
+
+  // Default view: grid on phones, mosaic on larger screens
+  // (change 600 to match the breakpoint used in your CSS)
+  setView(window.matchMedia("(max-width: 600px)").matches ? "grid" : "mosaic");
